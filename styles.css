@@ -134,8 +134,8 @@ footer a{color:var(--mute)}
   .nav{display:none}
   .hero__grid,.svc,.about__grid,.place__grid,.form__box{grid-template-columns:1fr}
   .svc__item--b{margin-top:0}
-  .spine{order:-1}
   .hero{padding-top:84px}
+  .spine svg{margin-top:8px}
   .spine svg{max-height:44svh;max-width:220px}
   .visit__grid{grid-template-columns:1fr;gap:12px;align-content:center}
   .visit__fig{order:-1}
